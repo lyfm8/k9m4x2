@@ -21,8 +21,6 @@ Copy-Item .env.sample .env
 # Edit .env and set API_KEY=<your Google AI Studio Free Tier key>
 ```
 
-See [MANUAL_SETUP.md](MANUAL_SETUP.md) for detailed Vietnamese step-by-step instructions (API key setup, GitHub Secrets, and AI Studio screenshot).
-
 ## Run Locally
 
 ```powershell

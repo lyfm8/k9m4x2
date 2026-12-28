@@ -20,12 +20,9 @@ htmlcov/
 *.key
 
 # Scraped articles, runtime logs, and local sync state
-data/*
-!data/.gitkeep
-logs/*
-!logs/.gitkeep
-state/*
-!state/.gitkeep
+data/
+logs/
+state/
 
 # Local prompt / brief PDF (do not publish to public repo)
 *.pdf
