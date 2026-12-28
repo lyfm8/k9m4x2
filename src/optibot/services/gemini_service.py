@@ -15,7 +15,8 @@ from optibot.models import AskResult, StoreStats, UploadResult
 
 logger = logging.getLogger("optibot.services.gemini")
 
-ARTICLE_URL_PATTERN = re.compile(r"Article URL:\s*(https?://\S+)", re.IGNORECASE)
+ARTICLE_URL_PATTERN = re.compile(r"Article URL:\s*(https?://[^\s)\]>]+)", re.IGNORECASE)
+GENERIC_URL_PATTERN = re.compile(r"https?://[^\s)\]>\"']+")
 RETRYABLE_HTTP_CODES = {408, 429, 500, 502, 503, 504}
 AUTH_HTTP_CODES = {401, 403}
 
@@ -317,7 +318,7 @@ class GeminiService:
         self,
         question: str,
         store_id: str,
-        model: str = "gemini-2.5-flash-lite",
+        model: str = "gemini-3.5-flash-lite",
     ) -> AskResult:
         """Query the File Search Store using the exact verbatim OptiBot system prompt."""
         config = types.GenerateContentConfig(
@@ -341,10 +342,14 @@ class GeminiService:
         )
 
         answer_text = str(_get_field(response, "text") or "").strip()
-        cited_urls = [
-            match.rstrip(".,)")
-            for match in ARTICLE_URL_PATTERN.findall(answer_text)
-        ]
+        raw_urls = ARTICLE_URL_PATTERN.findall(answer_text) or GENERIC_URL_PATTERN.findall(
+            answer_text
+        )
+        cited_urls: list[str] = []
+        for match in raw_urls:
+            cleaned = match.rstrip(".,;:)")
+            if cleaned and cleaned not in cited_urls:
+                cited_urls.append(cleaned)
 
         grounding_sources: list[str] = []
         candidates = _get_field(response, "candidates") or []

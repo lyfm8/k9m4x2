@@ -260,3 +260,25 @@ def test_gemini_service_initializes_client_with_v1beta_api_version(
     GeminiService(api_key="dummy-key")
     assert captured["api_key"] == "dummy-key"
     assert captured["http_options"].api_version == "v1beta"
+
+
+def test_ask_extracts_markdown_linked_citation_urls_when_article_url_prefix_omitted() -> None:
+    client = _make_mock_client()
+    client.models.generate_content.return_value = SimpleNamespace(
+        text=(
+            "* Open Files/Assets > Apps > YouTube.\n"
+            "See [How to Use YouTube with OptiSigns]"
+            "(https://support.optisigns.com/hc/en-us/articles/360051014713-How-to-Use-YouTube-with-OptiSigns)."
+        ),
+        candidates=[],
+    )
+
+    service = GeminiService(client=client, sleep_fn=lambda _: None)
+    res = service.ask(
+        question="How do I add a YouTube video?",
+        store_id="fileSearchStores/store-1",
+        model="gemini-3.5-flash-lite",
+    )
+    assert res.cited_urls == [
+        "https://support.optisigns.com/hc/en-us/articles/360051014713-How-to-Use-YouTube-with-OptiSigns"
+    ]

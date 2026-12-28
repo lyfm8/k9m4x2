@@ -61,7 +61,7 @@ def load_settings(env_file: Path | None = None) -> Settings:
         gemini_store_display_name=(
             os.getenv("GEMINI_STORE_DISPLAY_NAME") or "optibot-kb"
         ).strip(),
-        gemini_model=(os.getenv("GEMINI_MODEL") or "gemini-2.5-flash-lite").strip(),
+        gemini_model=(os.getenv("GEMINI_MODEL") or "gemini-3.5-flash-lite").strip(),
         zendesk_base_url=(
             os.getenv("ZENDESK_BASE_URL") or "https://support.optisigns.com"
         )
