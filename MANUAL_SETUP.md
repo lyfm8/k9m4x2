@@ -122,7 +122,7 @@ gh secret set GEMINI_API_KEY
 ## D. Chụp Screenshot Google AI Studio (Bắt buộc)
 
 1. Mở https://aistudio.google.com/ và chọn **Chat** (Prompt mới).
-2. Chọn model miễn phí hỗ trợ File Search (ví dụ: **Gemini 2.5 Flash-Lite** hoặc **Gemini 3 Flash Preview**).
+2. Chọn model miễn phí hỗ trợ File Search (khuyên dùng **Gemini 3.5 Flash-Lite** hoặc **Gemini 2.5 Flash** — cả hai đều tuân thủ tốt giới hạn tối đa 5 bullet points và trích dẫn URL).
 3. Mở ô **System instructions** và dán **chính xác nguyên văn** đoạn sau (không sửa bất kỳ ký tự nào):
 
 ```text

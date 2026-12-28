@@ -9,7 +9,7 @@ Automated Zendesk Help Center scraper, Markdown normalizer, and incremental uplo
 - **Scraping & Parsing:** Zendesk Help Center API v2, `requests`, `beautifulsoup4`, `markdownify`
 - **Container & Scheduler:** Docker + GitHub Actions (`ubuntu-latest`, daily cron + `workflow_dispatch`)
 - **State Persistence:** Dedicated `automation-state` Git branch (`state/sync_state.json`, metadata & hashes only)
-- **Testing:** `pytest` + `pytest-cov` (38 unit, integration, and edge-case tests)
+- **Testing:** `pytest` + `pytest-cov` (41 unit, integration, and edge-case tests)
 
 ## Setup
 
@@ -53,7 +53,7 @@ The container executes one full sync cycle, prints `OPTIBOT DAILY JOB SUMMARY`, 
 ## Daily Job & Logs
 
 - **Workflow:** [.github/workflows/daily-job.yml](https://github.com/lyfm8/k9m4x2/blob/main/.github/workflows/daily-job.yml) (runs daily at `01:17 UTC` / `08:17 UTC+7`; GitHub Actions cron dispatch timing may vary slightly under platform load).
-- **Daily Job Runs & Logs:** [GitHub Actions — OptiBot Daily Knowledge Sync](https://github.com/lyfm8/k9m4x2/actions/workflows/daily-job.yml) (each run publishes `OPTIBOT DAILY JOB SUMMARY` to the Job Summary and uploads full logs as a downloadable artifact).
+- **Daily Job Runs & Logs:** [GitHub Actions — OptiBot Daily Knowledge Sync](https://github.com/lyfm8/k9m4x2/actions/workflows/daily-job.yml) | Latest verified run: [#1 (`success`, 399 scanned / 399 skipped in 8.44s)](https://github.com/lyfm8/k9m4x2/actions/runs/52307722382) with downloadable `optibot-daily-logs-1` artifact.
 - **Delta Sync:** Tracks SHA-256 content hashes and Gemini document names in the [`automation-state`](https://github.com/lyfm8/k9m4x2/tree/automation-state) branch so unchanged articles are skipped and updated articles upload the new version before deleting the old document.
 
 ## Chunking Strategy
