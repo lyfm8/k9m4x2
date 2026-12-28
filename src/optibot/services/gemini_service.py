@@ -107,7 +107,10 @@ class GeminiService:
                 raise GeminiAuthError(
                     "Missing Gemini API key. Set API_KEY or GEMINI_API_KEY."
                 )
-            self.client = genai.Client(api_key=api_key)
+            self.client = genai.Client(
+                api_key=api_key,
+                http_options=types.HttpOptions(api_version="v1beta"),
+            )
 
         self.chunk_max_tokens = chunk_max_tokens
         self.chunk_overlap_tokens = chunk_overlap_tokens

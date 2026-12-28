@@ -1,10 +1,12 @@
 from __future__ import annotations
 
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import logging
+import threading
 import time
 from datetime import datetime, timezone
 
-from optibot.models import ArticleState, SyncSummary
+from optibot.models import ArticleState, MarkdownDocument, SyncSummary
 from optibot.services.article_service import ArticleService
 from optibot.services.gemini_service import (
     GeminiAuthError,
@@ -61,11 +63,13 @@ class SyncService:
         gemini_service: GeminiService,
         state_repository: StateRepository,
         store_display_name: str = "optibot-kb",
+        upload_workers: int = 1,
     ) -> None:
         self.article_service = article_service
         self.gemini_service = gemini_service
         self.state_repository = state_repository
         self.store_display_name = store_display_name
+        self.upload_workers = max(1, upload_workers)
 
     def run(
         self,
@@ -94,27 +98,38 @@ class SyncService:
         errors: list[str] = []
 
         current_urls: set[str] = set()
-        quota_exhausted = False
+        pending_work: list[tuple[MarkdownDocument, ArticleState | None]] = []
 
         for doc in collection.documents:
             current_urls.add(doc.url)
             existing = state.articles.get(doc.url)
-
             if existing is not None and existing.content_hash == doc.content_hash:
                 skipped += 1
                 continue
+            pending_work.append((doc, existing))
 
-            if quota_exhausted:
-                failed += 1
-                errors.append(
-                    f"Deferred {doc.slug} after Gemini API quota exhaustion"
-                )
-                continue
+        lock = threading.Lock()
+        quota_exhausted = threading.Event()
+        fatal_error: list[BaseException] = []
+
+        def _process_one(doc: MarkdownDocument, existing: ArticleState | None) -> None:
+            nonlocal added, updated, failed, uploaded_files
+
+            if fatal_error:
+                return
+            if quota_exhausted.is_set():
+                with lock:
+                    failed += 1
+                    errors.append(
+                        f"Deferred {doc.slug} after Gemini API quota exhaustion"
+                    )
+                return
 
             if doc.file_path is None:
-                failed += 1
-                errors.append(f"Missing saved file path for {doc.slug}")
-                continue
+                with lock:
+                    failed += 1
+                    errors.append(f"Missing saved file path for {doc.slug}")
+                return
 
             is_update = existing is not None
             try:
@@ -128,23 +143,26 @@ class SyncService:
                         "slug": doc.slug,
                     },
                 )
-            except GeminiAuthError:
-                raise
+            except GeminiAuthError as exc:
+                with lock:
+                    if not fatal_error:
+                        fatal_error.append(exc)
+                return
             except GeminiQuotaError as exc:
-                quota_exhausted = True
-                failed += 1
-                msg = f"Quota exhausted uploading {doc.slug}: {exc}"
-                errors.append(msg)
+                quota_exhausted.set()
+                with lock:
+                    failed += 1
+                    msg = f"Quota exhausted uploading {doc.slug}: {exc}"
+                    errors.append(msg)
                 logger.error(msg)
-                continue
+                return
             except GeminiError as exc:
-                failed += 1
-                msg = f"Failed uploading {doc.slug}: {exc}"
-                errors.append(msg)
+                with lock:
+                    failed += 1
+                    msg = f"Failed uploading {doc.slug}: {exc}"
+                    errors.append(msg)
                 logger.error(msg)
-                continue
-
-            uploaded_files += 1
+                return
 
             # Replace safely: delete the old document ONLY after the new version is active.
             if is_update and existing is not None:
@@ -160,22 +178,46 @@ class SyncService:
                             old_doc_name,
                             exc,
                         )
-                updated += 1
-            else:
-                added += 1
 
-            state.articles[doc.url] = ArticleState(
-                article_id=doc.article_id,
-                url=doc.url,
-                slug=doc.slug,
-                title=doc.title,
-                content_hash=doc.content_hash,
-                gemini_document_name=upload_result.document_name,
-                updated_at=doc.updated_at,
-                last_synced_at=_utc_now_iso(),
-            )
-            # Checkpoint immediately after each confirmed upload so partial progress survives retries.
-            self.state_repository.save(state)
+            with lock:
+                uploaded_files += 1
+                if is_update:
+                    updated += 1
+                else:
+                    added += 1
+
+                state.articles[doc.url] = ArticleState(
+                    article_id=doc.article_id,
+                    url=doc.url,
+                    slug=doc.slug,
+                    title=doc.title,
+                    content_hash=doc.content_hash,
+                    gemini_document_name=upload_result.document_name,
+                    updated_at=doc.updated_at,
+                    last_synced_at=_utc_now_iso(),
+                )
+                try:
+                    # Checkpoint immediately after each confirmed upload so partial progress survives retries.
+                    self.state_repository.save(state)
+                except OSError as exc:
+                    if not fatal_error:
+                        fatal_error.append(exc)
+
+        if self.upload_workers == 1 or len(pending_work) <= 1:
+            for doc, existing in pending_work:
+                _process_one(doc, existing)
+                if fatal_error:
+                    raise fatal_error[0]
+        else:
+            with ThreadPoolExecutor(max_workers=self.upload_workers) as executor:
+                futures = [
+                    executor.submit(_process_one, doc, existing)
+                    for doc, existing in pending_work
+                ]
+                for future in as_completed(futures):
+                    future.result()
+            if fatal_error:
+                raise fatal_error[0]
 
         # Delete removed articles ONLY when a complete catalog scan succeeded with zero upload errors.
         if collection.is_complete_catalog and collection.documents and failed == 0:

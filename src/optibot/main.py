@@ -160,6 +160,7 @@ def run_cli(argv: list[str] | None = None) -> int:
             gemini_service=gemini_service,
             state_repository=state_repo,
             store_display_name=settings.gemini_store_display_name,
+            upload_workers=settings.upload_workers,
         )
 
         summary = sync_service.run(

@@ -35,9 +35,10 @@ class Settings:
     log_dir: Path
     request_timeout_seconds: int = 30
     operation_timeout_seconds: int = 180
-    poll_interval_seconds: float = 2.0
+    poll_interval_seconds: float = 1.0
     max_retries: int = 3
     retry_backoff_base: float = 1.5
+    upload_workers: int = 4
 
 
 def _parse_int(value: str | None, default: int) -> int:
@@ -77,4 +78,5 @@ def load_settings(env_file: Path | None = None) -> Settings:
             os.getenv("OPERATION_TIMEOUT_SECONDS"), 180
         ),
         max_retries=_parse_int(os.getenv("MAX_RETRIES"), 3),
+        upload_workers=max(1, _parse_int(os.getenv("UPLOAD_WORKERS"), 4)),
     )

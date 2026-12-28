@@ -295,3 +295,44 @@ def test_sync_service_surfaces_state_persistence_failure(tmp_path: Path) -> None
 
     with pytest.raises(OSError, match="disk full"):
         sync.run()
+
+
+def test_sync_service_supports_parallel_upload_workers_safely(tmp_path: Path) -> None:
+    state_repo = StateRepository(tmp_path / "state" / "sync_state.json")
+    docs = [
+        _make_doc(
+            tmp_path,
+            str(i),
+            f"article-{i}",
+            f"https://support.optisigns.com/{i}",
+            f"hash-{i}",
+        )
+        for i in range(6)
+    ]
+
+    article_service = MagicMock()
+    article_service.collect_articles.return_value = ArticleCollectionResult(
+        documents=docs,
+        saved_paths=[d.file_path for d in docs],  # type: ignore[misc]
+        total_raw=6,
+        skipped_reasons=[],
+        is_complete_catalog=True,
+    )
+
+    gemini = _mock_gemini()
+    gemini.upload_document.side_effect = lambda store_id, file_path, display_name, custom_metadata=None: UploadResult(
+        document_name=f"{store_id}/documents/{display_name}",
+        parent=store_id,
+    )
+
+    sync = SyncService(
+        article_service=article_service,
+        gemini_service=gemini,
+        state_repository=state_repo,
+        upload_workers=3,
+    )
+    summary = sync.run()
+    assert summary.status == "SUCCESS"
+    assert summary.added == 6
+    assert summary.uploaded_files == 6
+    assert len(state_repo.load().articles) == 6

@@ -245,3 +245,18 @@ def test_ask_passes_verbatim_system_prompt_and_extracts_citations() -> None:
     assert kwargs["config"].tools[0].file_search.file_search_store_names == [
         "fileSearchStores/store-1"
     ]
+
+
+def test_gemini_service_initializes_client_with_v1beta_api_version(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    captured: dict = {}
+
+    def fake_client(**kwargs):
+        captured.update(kwargs)
+        return _make_mock_client()
+
+    monkeypatch.setattr("optibot.services.gemini_service.genai.Client", fake_client)
+    GeminiService(api_key="dummy-key")
+    assert captured["api_key"] == "dummy-key"
+    assert captured["http_options"].api_version == "v1beta"
