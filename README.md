@@ -62,4 +62,8 @@ Uploads pass explicit `chunking_config.white_space_config` parameters to Gemini 
 
 ## Assistant Sanity Check Screenshot
 
-- **Screenshot:** `docs/screenshots/assistant-youtube-sanity-check.png` _(pending live Google AI Studio capture after populating the File Search Store with your API key)_.
+Verified in Google AI Studio Build connected directly to `fileSearchStores/optibotkb-3vatc4vrm8ui` (`gemini-3.5-flash-lite`, verbatim OptiBot system prompt):
+
+![OptiBot answering "How do I add a YouTube video?" with cited Article URL](docs/screenshots/assistant-youtube-sanity-check.png)
+
+Direct link: [docs/screenshots/assistant-youtube-sanity-check.png](https://github.com/lyfm8/k9m4x2/blob/main/docs/screenshots/assistant-youtube-sanity-check.png)

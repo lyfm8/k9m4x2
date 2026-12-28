@@ -29,23 +29,13 @@
   - Đã chạy thực tế **Run #1 — `success`** (36s, container 8.44s, `Skipped: 399`): https://github.com/lyfm8/k9m4x2/actions/runs/52307722382
   - Đã tự động upload artifact log `optibot-daily-logs-1` và tự cập nhật nhánh `automation-state`.
 - [x] **Bonus Tests (Phase 6):** `41 / 41` tests `PASSED`, coverage **89%** trên `src/optibot`.
+- [x] **Google AI Studio Screenshot (Phase 2 & 8):** Đã chụp và kiểm chứng ảnh thật không lộ secret tại `docs/screenshots/assistant-youtube-sanity-check.png` (hiển thị đúng `Model: gemini-3.5-flash-lite`, `Store: fileSearchStores/optibotkb-3vatc4vrm8ui`, câu hỏi *"How do I add a YouTube video?"*, 5 bullet points, trích dẫn `Article URL:` và grounding source `how-to-use-youtube-with-optisigns`) và đã nhúng vào `README.md`.
 
-### Việc BẠN CẦN LÀM TIẾP THEO (còn 1 việc bắt buộc + 1 chỉnh nhẹ)
+### Trạng thái sẵn sàng nộp bài (100% hoàn thành)
 
-1. **[BẮT BUỘC] Chụp screenshot thật trên Google AI Studio & lưu vào repo** *(xem chi tiết từng bước ở Mục D bên dưới)*:
-   - Mở https://aistudio.google.com/, dán đúng System Prompt nguyên văn, kết nối Store `fileSearchStores/optibotkb-3vatc4vrm8ui`, hỏi `"How do I add a YouTube video?"`.
-   - Chụp ảnh màn hình rõ câu hỏi + câu trả lời + URL trích dẫn (đảm bảo **không lộ API key**).
-   - Lưu ảnh tại: `c:\Users\ADMIN\Documents\workshop\optisign\docs\screenshots\assistant-youtube-sanity-check.png`
-   - Nhắn lại cho trợ lý (hoặc tự `git add`, cập nhật `README.md`, `git commit`, `git push`) để nhúng ảnh vào `README.md` và hoàn tất 100%.
-2. **[KHUYẾN NGHỊ NHẸ — 10 giây] Cập nhật 2 dòng trong file `.env` local bạn đang mở:**
-   ```env
-   GEMINI_STORE_ID=fileSearchStores/optibotkb-3vatc4vrm8ui
-   GEMINI_MODEL=gemini-3.5-flash-lite
-   ```
-   *(Để khi bạn chạy `python main.py --ask "..."` hoặc `--sanity-check` ở máy local sẽ dùng model `gemini-3.5-flash-lite` tuân thủ tốt giới hạn 5 bullet points và trích dẫn URL.)*
-3. **[KHI NỘP BÀI] Kiểm tra lần cuối & gửi link repository:**
-   - Mở https://github.com/lyfm8/k9m4x2 để kiểm tra `README.md` hiển thị đẹp (≤ 1 trang, có ảnh screenshot và link Actions chạy xanh).
-   - Gửi link `https://github.com/lyfm8/k9m4x2` cho nhà tuyển dụng.
+- Toàn bộ hạng mục bắt buộc và bonus đều đã hoàn thành và kiểm chứng thực tế.
+- **Khuyến nghị nhỏ (tùy chọn ở máy local):** Đảm bảo file `.env` local có `GEMINI_STORE_ID=fileSearchStores/optibotkb-3vatc4vrm8ui` và `GEMINI_MODEL=gemini-3.5-flash-lite` khi chạy test local.
+- **Link nộp bài:** https://github.com/lyfm8/k9m4x2
 
 ---
 
