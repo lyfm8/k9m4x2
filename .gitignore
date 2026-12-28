@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment & secrets
+.env
+.env.*
+!.env.sample
+*.pem
+*.key
+
+# Scraped articles, runtime logs, and local sync state
+data/*
+!data/.gitkeep
+logs/*
+!logs/.gitkeep
+state/*
+!state/.gitkeep
+
+# Local prompt / brief PDF (do not publish to public repo)
+*.pdf
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
