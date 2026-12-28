@@ -52,9 +52,9 @@ The container executes one full sync cycle, prints `OPTIBOT DAILY JOB SUMMARY`, 
 
 ## Daily Job & Logs
 
-- **Workflow:** [.github/workflows/daily-job.yml](.github/workflows/daily-job.yml) (runs daily at `01:17 UTC` / `08:17 UTC+7`; GitHub Actions cron dispatch timing may vary slightly under platform load).
-- **Daily Job Runs & Logs:** _Pending public GitHub repository link — will be updated immediately after repository creation and first live run._
-- **Delta Sync:** Tracks SHA-256 content hashes and Gemini document names in the `automation-state` branch so unchanged articles are skipped and updated articles upload the new version before deleting the old document.
+- **Workflow:** [.github/workflows/daily-job.yml](https://github.com/lyfm8/k9m4x2/blob/main/.github/workflows/daily-job.yml) (runs daily at `01:17 UTC` / `08:17 UTC+7`; GitHub Actions cron dispatch timing may vary slightly under platform load).
+- **Daily Job Runs & Logs:** [GitHub Actions — OptiBot Daily Knowledge Sync](https://github.com/lyfm8/k9m4x2/actions/workflows/daily-job.yml) (each run publishes `OPTIBOT DAILY JOB SUMMARY` to the Job Summary and uploads full logs as a downloadable artifact).
+- **Delta Sync:** Tracks SHA-256 content hashes and Gemini document names in the [`automation-state`](https://github.com/lyfm8/k9m4x2/tree/automation-state) branch so unchanged articles are skipped and updated articles upload the new version before deleting the old document.
 
 ## Chunking Strategy
 
