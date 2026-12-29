@@ -1,7 +1,7 @@
 {
   "version": 1,
   "store_id": "fileSearchStores/optibotkb-3vatc4vrm8ui",
-  "last_successful_sync_at": "2026-12-28T13:45:41Z",
+  "last_successful_sync_at": "2026-12-29T08:22:49Z",
   "articles": {
     "https://support.optisigns.com/hc/en-us/articles/10159088954387-How-to-put-Live-TV-on-your-screens-with-OptiSigns": {
       "article_id": "10159088954387",
@@ -168,10 +168,10 @@
       "url": "https://support.optisigns.com/hc/en-us/articles/1500000493782-Billing-Changing-Plans-or-Screen-Counts",
       "slug": "billing-changing-plans-or-screen-counts",
       "title": "Billing: Changing Plans or Screen Counts",
-      "content_hash": "6b23827b6ca47240a049eb3c3bbdacc05104c77f9c551b68f845d9ce1bfb98e0",
-      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/billingchangingplansorscree-a2csqk8alc07",
-      "updated_at": "2026-12-07T21:28:22Z",
-      "last_synced_at": "2026-12-28T13:33:40Z"
+      "content_hash": "f8447fb517f0dd465b3898b33f1f774a5c0c62a2c48ce4325a3b0eb8fb1d4c3b",
+      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/billingchangingplansorscree-jk4tkeecqd7e",
+      "updated_at": "2026-12-28T17:46:41Z",
+      "last_synced_at": "2026-12-29T08:22:38Z"
     },
     "https://support.optisigns.com/hc/en-us/articles/1500001561861-How-to-mix-playlists-and-maintain-screen-time-share-with-OptiSigns-Content-Rotation-App": {
       "article_id": "1500001561861",
@@ -578,10 +578,10 @@
       "url": "https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide",
       "slug": "optisigns-getting-started-guide",
       "title": "OptiSigns - Getting Started Guide",
-      "content_hash": "2ce2cc9fb34af6d6338fe9ac0359d414b02b3015a0d9e31c0b1eea36276f226c",
-      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/optisignsgettingstartedguid-tuqjmop31ymh",
-      "updated_at": "2026-12-08T23:06:48Z",
-      "last_synced_at": "2026-12-28T13:33:31Z"
+      "content_hash": "79b6531a955dba5a2604ac3c71e0f49a5678e4c59e7f4ac2a9fb5a0b3263f098",
+      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/optisignsgettingstartedguid-dm8sucm1t39c",
+      "updated_at": "2026-12-28T17:02:22Z",
+      "last_synced_at": "2026-12-29T08:22:46Z"
     },
     "https://support.optisigns.com/hc/en-us/articles/18986181635859-How-to-Share-Contents-with-Other-Users-Teams": {
       "article_id": "18986181635859",
@@ -848,10 +848,10 @@
       "url": "https://support.optisigns.com/hc/en-us/articles/27458261258387-Move-Screens-or-Devices-from-One-Account-to-Another",
       "slug": "move-screens-or-devices-from-one-account-to-another",
       "title": "Move Screens or Devices from One Account to Another",
-      "content_hash": "23ac33ac88238f37f53c57d618b798a7854c4ffb98fa9c94d7445d5dbac899b1",
-      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/movescreensordevicesfromone-yrbd0369rcth",
-      "updated_at": "2026-11-25T17:26:29Z",
-      "last_synced_at": "2026-12-28T13:40:36Z"
+      "content_hash": "ea568e5830ee971f3ab7abd81ee6d4b851d25ca004129ae01eebb3dc25f73f5b",
+      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/movescreensordevicesfromone-8v670no4p9dy",
+      "updated_at": "2026-12-28T17:09:47Z",
+      "last_synced_at": "2026-12-29T08:22:43Z"
     },
     "https://support.optisigns.com/hc/en-us/articles/27463953562899-Amazon-TV-FireStick-Troubleshooting-Guide": {
       "article_id": "27463953562899",
@@ -1188,10 +1188,10 @@
       "url": "https://support.optisigns.com/hc/en-us/articles/33940834613139-What-Do-I-Get-With-an-OptiSigns-Free-Plan",
       "slug": "what-do-i-get-with-an-optisigns-free-plan",
       "title": "What Do I Get With an OptiSigns Free Plan?",
-      "content_hash": "d58eca040d2dc25491017171b9b0803fa50cdaff1684e1e71c4f8c5a96f118aa",
-      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/whatdoigetwithanoptisignsfr-d8vfg1bb5ps3",
-      "updated_at": "2026-11-25T17:31:29Z",
-      "last_synced_at": "2026-12-28T13:40:29Z"
+      "content_hash": "0be82eb5a5cea3089c7ddb1f10ee9118ca5ab851f4cb459de7386475bd7cf04e",
+      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/whatdoigetwithanoptisignsfr-3ubr226xqd83",
+      "updated_at": "2026-12-28T17:46:44Z",
+      "last_synced_at": "2026-12-29T08:22:38Z"
     },
     "https://support.optisigns.com/hc/en-us/articles/34087061669523-Amazon-Signage-Devices-Signage-Sticks-and-Signage-Displays": {
       "article_id": "34087061669523",
@@ -1238,20 +1238,20 @@
       "url": "https://support.optisigns.com/hc/en-us/articles/35577511423635-OptiSigns-Pro-Player-Advanced-Features",
       "slug": "optisigns-pro-player-advanced-features",
       "title": "OptiSigns Pro Player Advanced Features",
-      "content_hash": "8418a975626c0ce0d99c5e8bdf6bd673de70207e133d1360f4daf3736f7f99ed",
-      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/optisignsproplayeradvancedf-3ovmgea2xcfq",
-      "updated_at": "2026-12-08T23:31:51Z",
-      "last_synced_at": "2026-12-28T13:33:24Z"
+      "content_hash": "8a4d3c8371c38114018e3ae0c8460766bd4f6eceb19313356088ec425ea835bc",
+      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/optisignsproplayeradvancedf-7asx18bqvjkt",
+      "updated_at": "2026-12-28T22:09:03Z",
+      "last_synced_at": "2026-12-29T08:22:23Z"
     },
     "https://support.optisigns.com/hc/en-us/articles/35626165056787-How-to-Contact-OptiSigns-Support": {
       "article_id": "35626165056787",
       "url": "https://support.optisigns.com/hc/en-us/articles/35626165056787-How-to-Contact-OptiSigns-Support",
       "slug": "how-to-contact-optisigns-support",
       "title": "How to Contact OptiSigns Support",
-      "content_hash": "1232ae6ae9aa7f240fca763f4bd444a143df3469f3fd153c26b71d92c9354db6",
-      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/howtocontactoptisignssuppor-g95fcyu8e2m3",
-      "updated_at": "2026-12-07T18:21:48Z",
-      "last_synced_at": "2026-12-28T13:33:46Z"
+      "content_hash": "6fbf986b29b7334778353d94afcc88af0d3636d34019155a5fa18e66325de67d",
+      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/howtocontactoptisignssuppor-95w31mewlru9",
+      "updated_at": "2026-12-28T17:11:07Z",
+      "last_synced_at": "2026-12-29T08:22:41Z"
     },
     "https://support.optisigns.com/hc/en-us/articles/360016174554-How-to-Set-Up-and-Manage-OptiSigns-on-Amazon-FireTV-and-Firesticks": {
       "article_id": "360016174554",
@@ -1338,10 +1338,10 @@
       "url": "https://support.optisigns.com/hc/en-us/articles/360016374813-Set-Up-Add-or-Unpair-a-Screen",
       "slug": "set-up-add-or-unpair-a-screen",
       "title": "Set Up, Add, or Unpair a Screen",
-      "content_hash": "91a8c07f14f0dfe1f40d66390df8fbb3a9019063bfaa75380484df8ca8310183",
-      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/setupaddorunpairascreen-2x4095pdquuu",
-      "updated_at": "2026-11-25T18:01:47Z",
-      "last_synced_at": "2026-12-28T13:37:26Z"
+      "content_hash": "c3612867d1263bd315c2180eaec06f562083761a00ac4e96e84e32f64d225866",
+      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/setupaddorunpairascreen-4x3rncz7i5us",
+      "updated_at": "2026-12-28T17:46:46Z",
+      "last_synced_at": "2026-12-29T08:22:38Z"
     },
     "https://support.optisigns.com/hc/en-us/articles/360016375153-Assign-content-to-your-screens": {
       "article_id": "360016375153",
@@ -1438,20 +1438,20 @@
       "url": "https://support.optisigns.com/hc/en-us/articles/360016981853-Creating-and-Using-Schedules-with-OptiSigns",
       "slug": "creating-and-using-schedules-with-optisigns",
       "title": "Creating and Using Schedules with OptiSigns",
-      "content_hash": "f7513946919f18660675c4fd787ebf116f05b2b232a0417492546274b21b68b7",
-      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/creatingandusingscheduleswi-6rbltgrxm450",
-      "updated_at": "2026-12-04T22:27:29Z",
-      "last_synced_at": "2026-12-28T13:33:50Z"
+      "content_hash": "ddc01e9cd7563b38bd812cb8473114d7add80efee48f47abf58ea4306fb94b9e",
+      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/creatingandusingscheduleswi-q87t1as73gzj",
+      "updated_at": "2026-12-28T17:46:48Z",
+      "last_synced_at": "2026-12-29T08:22:35Z"
     },
     "https://support.optisigns.com/hc/en-us/articles/360016990233-Multi-users-Invite-your-team-members-to-your-account": {
       "article_id": "360016990233",
       "url": "https://support.optisigns.com/hc/en-us/articles/360016990233-Multi-users-Invite-your-team-members-to-your-account",
       "slug": "multi-users-invite-your-team-members-to-your-account",
       "title": "Multi-users: Invite your team members to your account",
-      "content_hash": "61b89b8b1f0af5a7a735fbb9718b54a6a24b99ac61f4be06a8c519399d5275a7",
-      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/multiusersinviteyourteammem-fnawsa8eukqy",
-      "updated_at": "2026-12-17T20:43:49Z",
-      "last_synced_at": "2026-12-28T13:21:43Z"
+      "content_hash": "b27bf82eb399f7f0a21809eb65c44bef6b0d8441db32736e6a0006e9ea5d1f48",
+      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/multiusersinviteyourteammem-tgcg3bf1v8o8",
+      "updated_at": "2026-12-28T17:03:02Z",
+      "last_synced_at": "2026-12-29T08:22:45Z"
     },
     "https://support.optisigns.com/hc/en-us/articles/360017964153-How-to-Use-Weather-Apps-in-OptiSigns": {
       "article_id": "360017964153",
@@ -1558,10 +1558,10 @@
       "url": "https://support.optisigns.com/hc/en-us/articles/360024859713-How-to-Display-Microsoft-Power-BI-Dashboards-Reports-with-OptiSigns",
       "slug": "how-to-display-microsoft-power-bi-dashboards-reports-with-optisigns",
       "title": "How to Display Microsoft Power BI Dashboards & Reports with OptiSigns",
-      "content_hash": "3b961d7f1d77545db1b5d60c279afc90f729472b98d6dba2bc0f17f120b69312",
-      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/howtodisplaymicrosoftpowerb-nfnwappcwm61",
-      "updated_at": "2026-11-25T18:09:41Z",
-      "last_synced_at": "2026-12-28T13:34:58Z"
+      "content_hash": "71d67f2757554a7788ab9b3ea4c41db23a661fc2bc24696ea00267b125a9f590",
+      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/howtodisplaymicrosoftpowerb-wzgak50agz0o",
+      "updated_at": "2026-12-28T18:19:51Z",
+      "last_synced_at": "2026-12-29T08:22:31Z"
     },
     "https://support.optisigns.com/hc/en-us/articles/360025626853-How-to-start-OptiSigns-automatically-when-devices-boot-up": {
       "article_id": "360025626853",
@@ -1658,10 +1658,10 @@
       "url": "https://support.optisigns.com/hc/en-us/articles/360034883113-Working-with-Teams-and-Security-Levels",
       "slug": "working-with-teams-and-security-levels",
       "title": "Working with Teams and Security Levels",
-      "content_hash": "38401b9504d6ca71187356b5ecc567518fb9bfbad3a1c94a69cb472ae2cea051",
-      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/workingwithteamsandsecurity-kabneb7nzygw",
-      "updated_at": "2026-11-25T17:18:22Z",
-      "last_synced_at": "2026-12-28T13:40:59Z"
+      "content_hash": "4ba29b7a806db293e71a9a8219b1707ed08ec4e0f638e3e7c9f525611977ab44",
+      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/workingwithteamsandsecurity-rik88ab2ye0u",
+      "updated_at": "2026-12-28T16:27:26Z",
+      "last_synced_at": "2026-12-29T08:22:49Z"
     },
     "https://support.optisigns.com/hc/en-us/articles/360035538093-My-image-content-are-bleeding-off-the-screens-with-Fire-TV-need-screen-calibration": {
       "article_id": "360035538093",
@@ -1708,10 +1708,10 @@
       "url": "https://support.optisigns.com/hc/en-us/articles/360037391854-How-to-Display-Content-From-Websites-That-Require-a-Login",
       "slug": "how-to-display-content-from-websites-that-require-a-login",
       "title": "How to Display Content From Websites That Require a Login",
-      "content_hash": "c3cf0cc6a4a1d48e92446a2149ac43a404dd3b85eb94fe03fde4bef39ed0aac1",
-      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/howtodisplaycontentfromwebs-kly543ad6bpr",
-      "updated_at": "2026-12-10T17:55:16Z",
-      "last_synced_at": "2026-12-28T13:33:08Z"
+      "content_hash": "20fa2734b70d0fcf1590bfe5e274ce259525e6bbc2351491acaf6288e0f99de5",
+      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/howtodisplaycontentfromwebs-3j7qf89jq3ki",
+      "updated_at": "2026-12-28T17:46:24Z",
+      "last_synced_at": "2026-12-29T08:22:39Z"
     },
     "https://support.optisigns.com/hc/en-us/articles/360037416494-How-to-Use-the-Jira-App": {
       "article_id": "360037416494",
@@ -2028,10 +2028,10 @@
       "url": "https://support.optisigns.com/hc/en-us/articles/360046356113-Advanced-Security-Managing-User-Roles",
       "slug": "advanced-security-managing-user-roles",
       "title": "Advanced Security: Managing User Roles",
-      "content_hash": "9feaf11f591e0e42022769e5f1b3e0999b8a084e7f1c7884927a35fdaa66dd2d",
-      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/advancedsecuritymanaginguse-jm3pcsv9v3an",
-      "updated_at": "2026-12-18T17:07:20Z",
-      "last_synced_at": "2026-12-28T13:20:25Z"
+      "content_hash": "8dda99b9293b790c453b900b119a776a24cb913c2edbde7c1b68f48edb051ef2",
+      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/advancedsecuritymanaginguse-7ov8npdiz5fj",
+      "updated_at": "2026-12-28T17:02:25Z",
+      "last_synced_at": "2026-12-29T08:22:45Z"
     },
     "https://support.optisigns.com/hc/en-us/articles/360046859534-How-to-Use-the-Twitch-App": {
       "article_id": "360046859534",
@@ -2098,10 +2098,10 @@
       "url": "https://support.optisigns.com/hc/en-us/articles/360048914673-Edit-Screen-What-Does-Each-Option-Do",
       "slug": "edit-screen-what-does-each-option-do",
       "title": "Edit Screen: What Does Each Option Do?",
-      "content_hash": "b8134a65b2593ea18aba74edf1c588a5d4ec4bafd2bd088967731fc162254c70",
-      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/editscreenwhatdoeseachoptio-ga3hevmxmt6o",
-      "updated_at": "2026-12-10T21:10:18Z",
-      "last_synced_at": "2026-12-28T13:33:07Z"
+      "content_hash": "fec9a61b92e21bea389e4a9b2c703abd4702c39ebcc6477a3365b9a93ad11aaf",
+      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/editscreenwhatdoeseachoptio-ykrcia2dk2tf",
+      "updated_at": "2026-12-28T17:46:51Z",
+      "last_synced_at": "2026-12-29T08:22:34Z"
     },
     "https://support.optisigns.com/hc/en-us/articles/360049030453-How-to-use-the-Motivational-Quote-App": {
       "article_id": "360049030453",
@@ -2358,10 +2358,10 @@
       "url": "https://support.optisigns.com/hc/en-us/articles/360055486554-Remotely-Control-and-Command-OptiSigns-Devices",
       "slug": "remotely-control-and-command-optisigns-devices",
       "title": "Remotely Control and Command OptiSigns Devices",
-      "content_hash": "e43e9f1f19b61cdec99c063d6feae4401ae963bea2bc037959357ebde5671287",
-      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/remotelycontrolandcommandop-tr8p7t5caymm",
-      "updated_at": "2026-12-07T21:34:27Z",
-      "last_synced_at": "2026-12-28T13:33:39Z"
+      "content_hash": "fd8a486763eec3de8da0055ab997ec19f98b6bb58016914afaca18a91dd032bb",
+      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/remotelycontrolandcommandop-sw15yw5sd7lj",
+      "updated_at": "2026-12-28T22:09:04Z",
+      "last_synced_at": "2026-12-29T08:22:23Z"
     },
     "https://support.optisigns.com/hc/en-us/articles/360055546594-How-does-pre-configured-devices-labeled-in-shipping-package": {
       "article_id": "360055546594",
@@ -2398,10 +2398,10 @@
       "url": "https://support.optisigns.com/hc/en-us/articles/360056090593-OptiSigns-Side-Menu-Options",
       "slug": "optisigns-side-menu-options",
       "title": "OptiSigns Side Menu Options",
-      "content_hash": "ebf139481b156dbc41348f7916650ed63364e6f05e0b590f10ae2c9f066aeaba",
-      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/optisignssidemenuoptions-wqfyu6rafgy4",
-      "updated_at": "2026-11-25T17:24:23Z",
-      "last_synced_at": "2026-12-28T13:40:38Z"
+      "content_hash": "e090800ebc2dd620dbbdcfe4c3d77c6060dc064a35a3248a75f2d6e249554bb0",
+      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/optisignssidemenuoptions-04tnr43dbc9j",
+      "updated_at": "2026-12-28T22:09:03Z",
+      "last_synced_at": "2026-12-29T08:22:27Z"
     },
     "https://support.optisigns.com/hc/en-us/articles/360056356414-How-to-use-Scrolling-Website-App": {
       "article_id": "360056356414",
@@ -2568,10 +2568,10 @@
       "url": "https://support.optisigns.com/hc/en-us/articles/360061576673-Advanced-Enforce-SSO-login-for-your-account",
       "slug": "advanced-enforce-sso-login-for-your-account",
       "title": "Advanced: Enforce SSO login for your account",
-      "content_hash": "966b41615123f3247db7f203d6f9d250dfb1739aa5f3c72536a0dbe75d47f4c5",
-      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/advancedenforcessologinfory-ya25jnfznngd",
-      "updated_at": "2026-12-17T20:43:50Z",
-      "last_synced_at": "2026-12-28T13:21:26Z"
+      "content_hash": "07aff97346abe79e860ed9b908fdc65e2ef2d37ade8c7491eeb77af8934a122d",
+      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/advancedenforcessologinfory-h0rxz2pftvic",
+      "updated_at": "2026-12-28T17:02:24Z",
+      "last_synced_at": "2026-12-29T08:22:46Z"
     },
     "https://support.optisigns.com/hc/en-us/articles/360063098753-How-to-mass-deploy-OptiSigns-on-Raspberry-Pi-devices": {
       "article_id": "360063098753",
@@ -2658,10 +2658,10 @@
       "url": "https://support.optisigns.com/hc/en-us/articles/38062664690195-Tagging-in-OptiSigns",
       "slug": "tagging-in-optisigns",
       "title": "Tagging in OptiSigns",
-      "content_hash": "e74dc5acdf73f219c8d58e4c3934551568b325414333f50da81a4b472e8d4e32",
-      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/tagginginoptisigns-qlh7mooc4wca",
-      "updated_at": "2026-12-04T20:40:10Z",
-      "last_synced_at": "2026-12-28T13:33:55Z"
+      "content_hash": "26adcf5f3f7cbdf521605020e67d16d434c627e7511e3d08687130f0d693978c",
+      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/tagginginoptisigns-pk4m362e5kaq",
+      "updated_at": "2026-12-28T22:09:04Z",
+      "last_synced_at": "2026-12-29T08:22:23Z"
     },
     "https://support.optisigns.com/hc/en-us/articles/38680194603155-ProMax": {
       "article_id": "38680194603155",
@@ -2738,10 +2738,10 @@
       "url": "https://support.optisigns.com/hc/en-us/articles/40736654972563-OptiSigns-Pro-ProMax-Player-Troubleshooting-Guide",
       "slug": "optisigns-pro-promax-player-troubleshooting-guide",
       "title": "OptiSigns Pro/ProMax Player Troubleshooting Guide",
-      "content_hash": "125f2fab043237b2f4d39948abbd46dec0df2beb56a4f62c10ceb4da2b8fcb54",
-      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/optisignspropromaxplayertro-xbsme9144cjc",
-      "updated_at": "2026-12-04T20:40:15Z",
-      "last_synced_at": "2026-12-28T13:33:52Z"
+      "content_hash": "d74c45113fdb7060c9a33b5cfcff5a565d7603f6029c1a907cd9cb8cc0344872",
+      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/optisignspropromaxplayertro-ee0ockmt4eys",
+      "updated_at": "2026-12-28T22:09:49Z",
+      "last_synced_at": "2026-12-29T08:22:23Z"
     },
     "https://support.optisigns.com/hc/en-us/articles/41432385864595-Designer-2-0-New-Features": {
       "article_id": "41432385864595",
@@ -2958,10 +2958,10 @@
       "url": "https://support.optisigns.com/hc/en-us/articles/4404616314515-How-to-Change-Account-Owners",
       "slug": "how-to-change-account-owners",
       "title": "How to Change Account Owners",
-      "content_hash": "dee4be3a9b12e5489208c912e58df1bbb62fdf83145a2d4bd9176e7be625535b",
-      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/howtochangeaccountowners-3evfn4uati23",
-      "updated_at": "2026-11-25T18:02:14Z",
-      "last_synced_at": "2026-12-28T13:37:18Z"
+      "content_hash": "3f3d2ee275d73d6f8812755d8a8c66781911047a79c7c079c52991efdd7d525a",
+      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/howtochangeaccountowners-n8qs1z1ziqu9",
+      "updated_at": "2026-12-28T17:10:52Z",
+      "last_synced_at": "2026-12-29T08:22:42Z"
     },
     "https://support.optisigns.com/hc/en-us/articles/4404827608467-How-to-unpin-OptiSigns-app-on-your-Managed-Android-Stick-Player": {
       "article_id": "4404827608467",
@@ -3278,20 +3278,20 @@
       "url": "https://support.optisigns.com/hc/en-us/articles/4414563797139-Generate-Manage-an-OptiSigns-API-Key",
       "slug": "generate-manage-an-optisigns-api-key",
       "title": "Generate & Manage an OptiSigns API Key",
-      "content_hash": "fccfc5a0d687978446e2f2bf215ef3056ea0e09667c65c0c5da183eadfd6a3e0",
-      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/generatemanageanoptisignsap-kt5wrsmzi967",
-      "updated_at": "2026-11-25T17:58:26Z",
-      "last_synced_at": "2026-12-28T13:38:10Z"
+      "content_hash": "f55d1a31e004943671da20ad3ce76f76acc82dc64158c23f05df98ed3e1398ca",
+      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/generatemanageanoptisignsap-mu6a3dd81blu",
+      "updated_at": "2026-12-28T19:53:42Z",
+      "last_synced_at": "2026-12-29T08:22:31Z"
     },
     "https://support.optisigns.com/hc/en-us/articles/4414563863827-Get-Started-with-OptiSigns-API": {
       "article_id": "4414563863827",
       "url": "https://support.optisigns.com/hc/en-us/articles/4414563863827-Get-Started-with-OptiSigns-API",
       "slug": "get-started-with-optisigns-api",
       "title": "Get Started with OptiSigns API",
-      "content_hash": "fbf001a02cabeba4814b9a898d59f5615cb62eadb29c22c6284b79329df000ac",
-      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/getstartedwithoptisignsapi-2tnc02ec6qjk",
-      "updated_at": "2026-11-25T18:00:07Z",
-      "last_synced_at": "2026-12-28T13:37:56Z"
+      "content_hash": "93260e146a91778a745df3079b2ef09dc2067aa3ab49758757766ec59a08c8d9",
+      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/getstartedwithoptisignsapi-31zm3e6873ne",
+      "updated_at": "2026-12-28T19:53:43Z",
+      "last_synced_at": "2026-12-29T08:22:30Z"
     },
     "https://support.optisigns.com/hc/en-us/articles/4414564078995-Error-Handling": {
       "article_id": "4414564078995",
@@ -3608,10 +3608,10 @@
       "url": "https://support.optisigns.com/hc/en-us/articles/53497007807251-Device-Management-and-Mass-Provisioning",
       "slug": "device-management-and-mass-provisioning",
       "title": "Device Management and Mass Provisioning",
-      "content_hash": "202a458567d75d208cf10086f4a475ae45e0a657c2c5f807f384bb75e5d053fc",
-      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/devicemanagementandmassprov-1jyyoh3lm5vb",
-      "updated_at": "2026-11-25T17:47:47Z",
-      "last_synced_at": "2026-12-28T13:39:31Z"
+      "content_hash": "ec0e90b17da11005eaf88de3488371599e4ee72734cc27bc756e691d801b36bb",
+      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/devicemanagementandmassprov-fpov9y57m4iq",
+      "updated_at": "2026-12-28T22:04:49Z",
+      "last_synced_at": "2026-12-29T08:22:27Z"
     },
     "https://support.optisigns.com/hc/en-us/articles/53952018650515-How-to-Display-Databricks-Dashboards-on-OptiSigns": {
       "article_id": "53952018650515",
@@ -3658,10 +3658,10 @@
       "url": "https://support.optisigns.com/hc/en-us/articles/55447693635731-How-to-Display-Grafana-Dashboards-on-OptiSigns",
       "slug": "how-to-display-grafana-dashboards-on-optisigns",
       "title": "How to Display Grafana Dashboards on OptiSigns",
-      "content_hash": "9d01418550d3a4a3434dc95b4596f2942163870d7c5fa3b3bde69e8a1f60ff10",
-      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/howtodisplaygrafanadashboar-b8cb476xdozd",
-      "updated_at": "2026-11-25T17:12:48Z",
-      "last_synced_at": "2026-12-28T13:41:12Z"
+      "content_hash": "dc25e618d8b801b7b2b11d8093123c0b480633bf801222573d62f2917338177b",
+      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/howtodisplaygrafanadashboar-gd6c2ftfw8bj",
+      "updated_at": "2026-12-28T18:19:10Z",
+      "last_synced_at": "2026-12-29T08:22:34Z"
     },
     "https://support.optisigns.com/hc/en-us/articles/55450681344915-Connect-SharePoint-News-to-OptiSigns-Digital-Signage": {
       "article_id": "55450681344915",
@@ -3738,10 +3738,10 @@
       "url": "https://support.optisigns.com/hc/en-us/articles/56493703696659-How-to-Display-Datadog-Dashboards-on-OptiSigns",
       "slug": "how-to-display-datadog-dashboards-on-optisigns",
       "title": "How to Display Datadog Dashboards on OptiSigns",
-      "content_hash": "a902eded9937db4321d0832780d972eff06d669c01c7ae33185bd7a87e953781",
-      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/howtodisplaydatadogdashboar-4j4m5cs7xpee",
-      "updated_at": "2026-12-01T04:08:56Z",
-      "last_synced_at": "2026-12-28T13:34:22Z"
+      "content_hash": "e21bf91d96086cd4dd9a64068bfc56107c2260d3f96c44507bcc95b0e5100eca",
+      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/howtodisplaydatadogdashboar-fmodgd6945yx",
+      "updated_at": "2026-12-28T18:18:48Z",
+      "last_synced_at": "2026-12-29T08:22:34Z"
     },
     "https://support.optisigns.com/hc/en-us/articles/56498363329683-How-to-Use-the-Air-Quality-Index-App": {
       "article_id": "56498363329683",
@@ -3832,6 +3832,46 @@
       "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/howtousetrashtorestoredelet-dyaovso5usg3",
       "updated_at": "2026-12-11T18:06:45Z",
       "last_synced_at": "2026-12-28T13:33:01Z"
+    },
+    "https://support.optisigns.com/hc/en-us/articles/59039625496211-Forgot-Your-Password-or-Didn-t-Get-the-Reset-Email": {
+      "article_id": "59039625496211",
+      "url": "https://support.optisigns.com/hc/en-us/articles/59039625496211-Forgot-Your-Password-or-Didn-t-Get-the-Reset-Email",
+      "slug": "forgot-your-password-or-didnt-get-the-reset-email",
+      "title": "Forgot Your Password or Didn't Get the Reset Email",
+      "content_hash": "19b042c32672a344ce9fabf7fe2a9bdab8edd764940365b347f86a3112942599",
+      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/forgotyourpasswordordidntge-3y20pa4x8kuh",
+      "updated_at": "2026-12-28T17:10:52Z",
+      "last_synced_at": "2026-12-29T08:22:41Z"
+    },
+    "https://support.optisigns.com/hc/en-us/articles/59043693139603-OptiSigns-Plans-and-Pricing": {
+      "article_id": "59043693139603",
+      "url": "https://support.optisigns.com/hc/en-us/articles/59043693139603-OptiSigns-Plans-and-Pricing",
+      "slug": "optisigns-plans-and-pricing",
+      "title": "OptiSigns Plans and Pricing",
+      "content_hash": "17a13c163483112be910aa61a65826f840dc8acd0e50d4e691356d7359aa3868",
+      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/optisignsplansandpricing-ifmj0xmtvz4n",
+      "updated_at": "2026-12-28T20:08:12Z",
+      "last_synced_at": "2026-12-29T08:22:29Z"
+    },
+    "https://support.optisigns.com/hc/en-us/articles/59043702015891-Get-a-New-Pairing-Code-for-Your-Screen": {
+      "article_id": "59043702015891",
+      "url": "https://support.optisigns.com/hc/en-us/articles/59043702015891-Get-a-New-Pairing-Code-for-Your-Screen",
+      "slug": "get-a-new-pairing-code-for-your-screen",
+      "title": "Get a New Pairing Code for Your Screen",
+      "content_hash": "539c86487cd8de0dbf8dbd5750878b2c67ff5469c5cb9c5410efa498fe158781",
+      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/getanewpairingcodeforyoursc-ckdznpfc5es9",
+      "updated_at": "2026-12-28T20:24:28Z",
+      "last_synced_at": "2026-12-29T08:22:26Z"
+    },
+    "https://support.optisigns.com/hc/en-us/articles/59043718910611-Mute-a-Screen-or-Change-Its-Volume": {
+      "article_id": "59043718910611",
+      "url": "https://support.optisigns.com/hc/en-us/articles/59043718910611-Mute-a-Screen-or-Change-Its-Volume",
+      "slug": "mute-a-screen-or-change-its-volume",
+      "title": "Mute a Screen or Change Its Volume",
+      "content_hash": "58ccdc302c5b1282d95454b32ab033b247dd8ef10b73f3ab11fa40ad500d4713",
+      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/muteascreenorchangeitsvolum-rjzf1sydkvpe",
+      "updated_at": "2026-12-28T20:16:12Z",
+      "last_synced_at": "2026-12-29T08:22:27Z"
     },
     "https://support.optisigns.com/hc/en-us/articles/6086986017299-How-to-use-OptiSigns-Screen-Capture-app": {
       "article_id": "6086986017299",
