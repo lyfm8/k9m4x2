@@ -1,7 +1,7 @@
 {
   "version": 1,
   "store_id": "fileSearchStores/optibotkb-3vatc4vrm8ui",
-  "last_successful_sync_at": "2026-12-29T08:22:49Z",
+  "last_successful_sync_at": "2026-12-30T07:55:52Z",
   "articles": {
     "https://support.optisigns.com/hc/en-us/articles/10159088954387-How-to-put-Live-TV-on-your-screens-with-OptiSigns": {
       "article_id": "10159088954387",
@@ -1188,10 +1188,10 @@
       "url": "https://support.optisigns.com/hc/en-us/articles/33940834613139-What-Do-I-Get-With-an-OptiSigns-Free-Plan",
       "slug": "what-do-i-get-with-an-optisigns-free-plan",
       "title": "What Do I Get With an OptiSigns Free Plan?",
-      "content_hash": "0be82eb5a5cea3089c7ddb1f10ee9118ca5ab851f4cb459de7386475bd7cf04e",
-      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/whatdoigetwithanoptisignsfr-3ubr226xqd83",
-      "updated_at": "2026-12-28T17:46:44Z",
-      "last_synced_at": "2026-12-29T08:22:38Z"
+      "content_hash": "124f9b6a8d8f8d25d04349f1d0cf0ff343c19055012cf9ff0f63f750bd5e2421",
+      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/whatdoigetwithanoptisignsfr-3gi9yca4pn50",
+      "updated_at": "2026-12-29T15:53:40Z",
+      "last_synced_at": "2026-12-30T07:55:52Z"
     },
     "https://support.optisigns.com/hc/en-us/articles/34087061669523-Amazon-Signage-Devices-Signage-Sticks-and-Signage-Displays": {
       "article_id": "34087061669523",
