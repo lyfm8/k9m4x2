@@ -1,7 +1,7 @@
 {
   "version": 1,
   "store_id": "fileSearchStores/optibotkb-3vatc4vrm8ui",
-  "last_successful_sync_at": "2026-12-31T07:58:45Z",
+  "last_successful_sync_at": "2027-01-01T08:23:06Z",
   "articles": {
     "https://support.optisigns.com/hc/en-us/articles/10159088954387-How-to-put-Live-TV-on-your-screens-with-OptiSigns": {
       "article_id": "10159088954387",
@@ -2358,10 +2358,10 @@
       "url": "https://support.optisigns.com/hc/en-us/articles/360055486554-Remotely-Control-and-Command-OptiSigns-Devices",
       "slug": "remotely-control-and-command-optisigns-devices",
       "title": "Remotely Control and Command OptiSigns Devices",
-      "content_hash": "fd8a486763eec3de8da0055ab997ec19f98b6bb58016914afaca18a91dd032bb",
-      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/remotelycontrolandcommandop-sw15yw5sd7lj",
-      "updated_at": "2026-12-28T22:09:04Z",
-      "last_synced_at": "2026-12-29T08:22:23Z"
+      "content_hash": "8650b0368d5d995f0697cb5e6a1f074aad630da1a95b4923a967c0fd3216c3f4",
+      "gemini_document_name": "fileSearchStores/optibotkb-3vatc4vrm8ui/documents/remotelycontrolandcommandop-cv5hx7id0acy",
+      "updated_at": "2026-12-31T17:36:19Z",
+      "last_synced_at": "2027-01-01T08:23:05Z"
     },
     "https://support.optisigns.com/hc/en-us/articles/360055546594-How-does-pre-configured-devices-labeled-in-shipping-package": {
       "article_id": "360055546594",
